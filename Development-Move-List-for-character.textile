@@ -14,13 +14,13 @@ run
 runattack
 walk
 
-freespecial - a level one special attack
-freespecial11 - something looking similar to a dash
-freespecial2 - another mid level special attack
-freespecial5 - most powerful special attack
-freespecial3 - a projectile move(throwing some kind of blast)
-freespecial4 - transforming animation
-freespecial6 - most powerful projectile move(can be screen clearing)
+**freespecial** - a level one special attack
+**freespecial11** - something looking similar to a dash
+**freespecial2** - another mid level special attack
+**freespecial5** - most powerful special attack
+**freespecial3** - a projectile move(throwing some kind of blast)
+**freespecial4** - transforming animation
+**freespecial6** - most powerful projectile move(can be screen clearing)
 
 The key combinations for the specials are the following:
 
