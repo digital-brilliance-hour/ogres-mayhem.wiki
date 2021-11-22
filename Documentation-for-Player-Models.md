@@ -1,8 +1,8 @@
 Players have a specific setup. When creating the models, you need to apply the correct animationscript, and script files to point to the correct files. 
 
 This information will be applied in the Character Details area:
-`animationscript data/scripts/spawns.c
-script data/scripts/playerscript.c`
+```animationscript data/scripts/spawns.c
+script data/scripts/playerscript.c```
 
 This will ensure that the player has access to the custom animation functions and commands that's required.
 
