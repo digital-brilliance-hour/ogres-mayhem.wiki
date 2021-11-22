@@ -13,6 +13,7 @@ rise
 run
 runattack
 walk
+spawn - which will be ONLY the first frame of the idle animation. 
 
 **freespecial** - a level one special attack
 **freespecial11** - something looking similar to a dash
