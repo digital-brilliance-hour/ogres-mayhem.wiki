@@ -32,7 +32,9 @@ If you want the special move to use 20 MP, then the code would look like this:
 This code can be placed either above or below the _mponly_ line of code. 
 
 Power Moves drain all of your MP, so for these animations, you would use the following code instead:
-```@cmd changeentityproperty getlocalvar("self") "mp" 0```
+```c
+@cmd changeentityproperty getlocalvar("self") "mp" 0
+```
 
 This code takes the current model being used and drains all the MP by setting it to 0. 
 
