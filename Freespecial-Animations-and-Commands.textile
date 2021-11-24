@@ -32,7 +32,7 @@ If you want the special move to use 20 MP, then the code would look like this:
 This code can be placed either above or below the _mponly_ line of code. 
 
 Power Moves drain all of your MP, so for these animations, you would use the following code instead:
-```c
+```javascript
 @cmd changeentityproperty getlocalvar("self") "mp" 0
 ```
 
