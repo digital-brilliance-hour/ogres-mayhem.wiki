@@ -8,6 +8,7 @@ chargeattack - when the player presses and hold attack key for a few seconds and
 fall
 idle
 jump
+jumpattack
 pain
 rise
 run
