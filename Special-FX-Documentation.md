@@ -22,6 +22,7 @@ Code to dash forward:
 Frames for disappearing dash:
 
 ```ruby
+        delay 2
         fshadow	0
 	drawmethod	scale 0.3 0.2
 	drawmethod	alpha 1
