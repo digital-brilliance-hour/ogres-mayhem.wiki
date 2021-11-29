@@ -32,12 +32,15 @@ code for the power level assignments can be found in: build/Data/scripts/levelhe
 
 Action Move list:
 Action: Power Level 2 - **freespecial**, Drains 10 MP
-Up, Up, Action: Power Level 3 - **freespecial2**, Drains 20 MP
-Down, Down, Action - Power Level 5 - **freespecial5**, Drains 30 MP
+Up, Action: Power Level 3 - **freespecial2**, Drains 20 MP
+Down, Action - Power Level 5 - **freespecial5**, Drains 30 MP
 
 Power Move list: Drains all MP
 Power: Power Level 4 - **freespecial3**
-Down, Down, Power: Power Level 7 - **freespecial4**
-Up, Up, Power: Power Level 6 - **freespecial6**
+Down, Power: Power Level 7 - **freespecial4**
+Up, Power: Power Level 6 - **freespecial6**
 
+Dash Vertically:
+Up, Up: dodge
+Down, Down: dodge
 
