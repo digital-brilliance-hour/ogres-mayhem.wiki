@@ -12,6 +12,7 @@ jumpattack
 pain
 rise
 run
+dodge - using same frames as freespecial11
 runattack
 walk
 spawn - which will be ONLY the first frame of the idle animation. 
