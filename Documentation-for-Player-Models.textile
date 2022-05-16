@@ -24,7 +24,8 @@ com d a3 freespecial5
 com a2 freespecial11
 com s freespecial3
 com u s freespecial6
-com d s freespecial4```
+com d s freespecial4
+comd d f freespecial7```
 
 Is any of those freespecial animations are available for the player model, you would assign the corresponding "com" with that animation. 
 
