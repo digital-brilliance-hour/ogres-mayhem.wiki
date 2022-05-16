@@ -49,4 +49,10 @@ Down, Down: dodge
 freespecial4 – 1st transformation animation
 freespecial7 – 2nd transformation animation
 freespecial8 – 3rd transformation animation
-freespecial9 – 4th transformation animation
+freespecial9 – 4th transformation animation 
+
+**Key combinations**
+freespecial4 – Down+Power
+freespecial7 – Down,Forward+Power
+freespecial8 – Down,Backward+Power
+freespecial9 – Down,Up+Power
