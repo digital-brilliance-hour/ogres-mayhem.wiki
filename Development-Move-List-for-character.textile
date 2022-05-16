@@ -45,3 +45,8 @@ Up, Up: dodge
 Down, Down: dodge
 
 **transformation**
+
+freespecial4 – 1st transformation animation
+freespecial7 – 2nd transformation animation
+freespecial8 – 3rd transformation animation
+freespecial9 – 4th transformation animation
