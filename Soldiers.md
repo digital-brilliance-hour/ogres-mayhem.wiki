@@ -21,7 +21,7 @@ void main() {
 }
 @end_script
 noatk_duration 900
-coords 580 <whatever-y-value>
+coords 530 <whatever-y-value>
 at <whatever-at-value>
 ```
 
