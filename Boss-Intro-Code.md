@@ -6,15 +6,15 @@ If you're unsure where, just put it under the ```stagenumber``` declaration
 
 Next involve a lot of math to target the appropriate part of the stage. There are three things to take note of when determining this. 
 
-Where you want your player to stand
-Where you want the boss to stand. 
-Making sure there's at least 500 worth of background to work with
+* Where you want your player to stand
+* Where you want the boss to stand. 
+* Making sure there's at least 500 worth of background to work with
 
 Some relationships you need to be mindful of:
 
-You will be spawning the boss model outside of the camera, so 530 from the ```at``` point. Because you want the boss to already be spawned and waiting by the time they're in camera view. 
-By default the camera offset for the player is in the middle of the camera, 240px. Since the camera width size is 480px. 
-In order for the player to appear on the left side of the screen when the camera moves, there's a shift of the offset to 120 instead of 240. That has to be taken into account. 
+* You will be spawning the boss model outside of the camera, so 530 from the ```at``` point. Because you want the boss to already be spawned and waiting by the time they're in camera view. 
+* By default the camera offset for the player is in the middle of the camera, 240px. Since the camera width size is 480px. 
+* In order for the player to appear on the left side of the screen when the camera moves, there's a shift of the offset to 120 instead of 240. That has to be taken into account. 
 
 Now let's go over the following code:
 
