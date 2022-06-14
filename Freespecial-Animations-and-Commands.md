@@ -22,15 +22,15 @@ We also have to make sure we determine how much MP we use for each animation.
 
 [Here's a breakdown of the animation/MP Drain relationship. Click here to view.](https://github.com/digital-brilliance-hour/ogres-mayhem/wiki/Development-Move-List-for-character)
 
-Action Moves only use a bit of MP(10, 20, and 30MP). So for action moves you would use the command "energycost num", where _num_ equals the amount of MP to use. 
+Action Moves only use a bit of MP(10, 20, and 30MP). So for action moves you would use the command "@cmd mpcost num", where _num_ equals the amount of MP to use. 
 
 Example: If you want the special move to use up 10 MP, then you would put a 10 in place of the _num_, where the code looks like this:
 
-```energycost 10```
+```@cmd mpcost 10```
 
 If you want the special move to use 20 MP, then the code would look like this:
 
-```energycost 20```
+```@cmd mpcost 20```
 
 .etc. 
 
